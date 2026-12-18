@@ -49,7 +49,7 @@
     <qpid-client-version>6.4.0</qpid-client-version>
     <geronimo-jms-version>1.1.1</geronimo-jms-version>
     <testcontainers.version>1.12.5</testcontainers.version>
-    <testng.version>6.14.3</testng.version>
+    <testng.version>7.12.0</testng.version>
     <awaitility.version>4.2.0</awaitility.version>
     <assertj.version>3.15.0</assertj.version>
     <mockito.version>5.12.0</mockito.version>
@@ -171,6 +171,13 @@
     </dependency>
 
     <!-- dependencies for tests -->
+    <dependency>
+      <groupId>org.testng</groupId>
+      <artifactId>testng</artifactId>
+      <version>${testng.version}</version>
+      <scope>test</scope>
+    </dependency>
+
     <dependency>
       <groupId>io.streamnative</groupId>
       <artifactId>testmocks</artifactId>

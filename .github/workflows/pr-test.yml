@@ -6,6 +6,7 @@ on:
     branches:
       - master
       - branch-*
+      - '!branch-5.0.*'
   push:
     # Only maintenance / main lines. Exclude PR head branches like branch-4.0.10.2
     # so "branch-4.0.10.2 -> branch-4.0" PRs are not double-triggered by push.
